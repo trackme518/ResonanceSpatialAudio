@@ -3,7 +3,7 @@ package com.google.resonanceaudio;
 /**
  * Simple playhead/transport around a decoded {@link WavUtil.WavData} buffer,
  * used by the standalone (non Sound library) examples. Every audio block,
- * call {@link #sendTo(SoundSource)} to feed the next
+ * call {@link #sendTo(SoundSource, int)} to feed the next
  * {@code ResonanceAudio.getFramesPerBuffer()} frames of audio into a
  * {@link SoundSource} (silence when stopped).
  */
